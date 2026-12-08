@@ -1,6 +1,6 @@
 # Regenerates the animated 3D contribution calendar shown on the profile README.
 # Output is committed to profile-3d-contrib/ on main; the theme lives in
-# .github/profile-3d-settings.json (single violet palette).
+# .github/profile-3d-settings.json (orange-on-dark brand palette).
 name: Generate 3D contribution graph
 
 on:

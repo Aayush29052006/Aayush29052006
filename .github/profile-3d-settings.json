@@ -1,17 +1,20 @@
 {
-  "type": "normal",
+  "type": "rainbow",
   "fileName": "profile-rainbow-dark.svg",
   "backgroundColor": "#0D1117",
   "foregroundColor": "#E6EDF3",
-  "strongColor": "#A78BFA",
+  "strongColor": "#FDE047",
   "weakColor": "#8B949E",
-  "radarColor": "#A78BFA",
+  "radarColor": "#22D3EE",
   "growingAnimation": true,
-  "contribColors": [
-    "#1C1A2B",
-    "#3B2F6E",
-    "#5B46A8",
-    "#8066D9",
-    "#A78BFA"
-  ]
+  "saturation": "75%",
+  "contribLightness": [
+    "18%",
+    "35%",
+    "45%",
+    "55%",
+    "65%"
+  ],
+  "duration": "12s",
+  "hueRatio": -7
 }
